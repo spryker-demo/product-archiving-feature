@@ -1,0 +1,15 @@
+{
+    "name": "spryker-demo/product-archiving-feature",
+    "description": "Product archiving [feature]",
+    "type": "metapackage",
+    "license": "proprietary",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": ">=8.0",
+        "spryker-demo/product-management": "^1.0.0"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
