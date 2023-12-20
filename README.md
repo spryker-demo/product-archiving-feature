@@ -17,8 +17,27 @@ $config[KernelConstants::CORE_NAMESPACES] = [
 ];
 ```
 
-### Todo
+### Replace extension for `ProductManagementDependencyProvider`
 
 ```
- todo
+# src/Pyz/Zed/ProductManagement/ProductManagementDependencyProvider.php
+
+use SprykerDemo\Zed\ProductManagement\ProductManagementDependencyProvider as SprykerDemoProductManagementDependencyProvider;
+
+class ProductManagementDependencyProvider extends SprykerDemoProductManagementDependencyProvider
+
 ```
+
+
+### Build Propel classes
+
+```
+console propel:install
+```
+
+### Generate Backoffice translations
+
+```
+console translator:generate-cache
+```
+
