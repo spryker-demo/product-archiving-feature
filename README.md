@@ -25,9 +25,24 @@ $config[KernelConstants::CORE_NAMESPACES] = [
 use SprykerDemo\Zed\ProductManagement\ProductManagementDependencyProvider as SprykerDemoProductManagementDependencyProvider;
 
 class ProductManagementDependencyProvider extends SprykerDemoProductManagementDependencyProvider
+{
+    ...
+}
+```
+### Add `soft_delete` Propel behavior to `spy_product.schema.xml`.
 
 ```
+<?xml version="1.0"?>
+<database xmlns="spryker:schema-01" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="zed" xsi:schemaLocation="spryker:schema-01 https://static.spryker.com/schema-01.xsd" namespace="Orm\Zed\Product\Persistence" package="src.Orm.Zed.Product.Persistence">
 
+    <table name="spy_product">
+        <behavior name="soft_delete">
+            <parameter name="deleted_column" value="deleted_at" />
+        </behavior>
+    </table>
+
+</database>
+```
 
 ### Build Propel classes
 
