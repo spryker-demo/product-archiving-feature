@@ -17,7 +17,20 @@ $config[KernelConstants::CORE_NAMESPACES] = [
 ];
 ```
 
-### Replace extension for `ProductManagementDependencyProvider`
+### Replace extending class for `ProductDependencyProvider`
+
+```
+# src/Pyz/Zed/Product/ProductDependencyProvider.php
+
+use SprykerDemo\Zed\Product\ProductDependencyProvider as SprykerDemoProductDependencyProvider;
+
+class ProductDependencyProvider extends SprykerDemoProductDependencyProvider
+{
+    ...
+}
+```
+
+### Replace extending class for `ProductManagementDependencyProvider`
 
 ```
 # src/Pyz/Zed/ProductManagement/ProductManagementDependencyProvider.php
