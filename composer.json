@@ -7,7 +7,7 @@
     "prefer-stable": true,
     "require": {
         "php": ">=8.0",
-        "spryker-demo/product": "^1.0.0",
+        "spryker-demo/product-archiving": "^1.0.0",
         "spryker-demo/product-management": "^1.0.0"
     },
     "config": {

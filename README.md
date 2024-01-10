@@ -17,32 +17,6 @@ $config[KernelConstants::CORE_NAMESPACES] = [
 ];
 ```
 
-### Replace extending class for `ProductDependencyProvider`
-
-```
-# src/Pyz/Zed/Product/ProductDependencyProvider.php
-
-use SprykerDemo\Zed\Product\ProductDependencyProvider as SprykerDemoProductDependencyProvider;
-
-class ProductDependencyProvider extends SprykerDemoProductDependencyProvider
-{
-    ...
-}
-```
-
-### Replace extending class for `ProductManagementDependencyProvider`
-
-```
-# src/Pyz/Zed/ProductManagement/ProductManagementDependencyProvider.php
-
-use SprykerDemo\Zed\ProductManagement\ProductManagementDependencyProvider as SprykerDemoProductManagementDependencyProvider;
-
-class ProductManagementDependencyProvider extends SprykerDemoProductManagementDependencyProvider
-{
-    ...
-}
-```
-
 ### Build Propel classes
 
 ```
