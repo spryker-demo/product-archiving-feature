@@ -17,18 +17,44 @@ $config[KernelConstants::CORE_NAMESPACES] = [
 ];
 ```
 
-### Inherit project `ProductManagementDependencyProvider` class from the corresponding Spryker Demo one
+### Wire the table action expander plugin
 
 ```
 # src/Pyz/Zed/ProductManagement/ProductManagementDependencyProvider.php
 
+use SprykerDemo\Zed\ProductArchivingGui\Communication\Plugin\ProductManagement\ProductArchivingProductVariantTableActionExpanderPlugin;
 use SprykerDemo\Zed\ProductManagement\ProductManagementDependencyProvider as SprykerDemoProductManagementDependencyProvider;
 
 class ProductManagementDependencyProvider extends SprykerDemoProductManagementDependencyProvider
 {
     ...
+
+    /**
+     * @return array<\SprykerDemo\Zed\ProductManagement\Dependency\Plugin\ProductVariantTableActionExpanderPluginInterface>
+     */
+    protected function getProductVariantTableActionExpanderPlugins(): array
+    {
+        return [
+            new ProductArchivingProductVariantTableActionExpanderPlugin(),
+        ];
+    }
 }
 ```
+
+### Inherit project class `ProductManagementCommunicationFactory` from the corresponding Spryker Demo one
+
+```
+# src/Pyz/Zed/ProductManagement/Communication/ProductManagementCommunicationFactory.php
+
+use SprykerDemo\Zed\ProductManagement\Communication\ProductManagementCommunicationFactory as SprykerDemoProductManagementCommunicationFactory;
+
+class ProductManagementCommunicationFactory extends SprykerDemoProductManagementCommunicationFactory
+{
+    ...
+}
+```
+
+
 
 ### Build Propel classes
 
