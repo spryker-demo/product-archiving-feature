@@ -10,7 +10,15 @@
         "spryker-demo/product-archiving": "^1.0.0",
         "spryker-demo/product-archiving-gui": "^1.0.0"
     },
-    "config": {
-        "sort-packages": true
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0.x-dev"
+        }
+    },
+    "repositories": {
+        "spryker-demo-propel-soft-delete-behavior": {
+            "type": "vcs",
+            "url": "https://github.com/spryker-projects/propel2-soft-delete-behavior.git"
+        }
     }
 }
